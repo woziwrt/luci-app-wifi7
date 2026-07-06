@@ -1,3 +1,15 @@
+> # ⚠️ Deprecated & archived — do not use
+>
+> This was an **early prototype** (a single monolithic `Network > WiFi 7` page) and is **no longer maintained**.
+> It has been fully superseded by a complete rewrite with MLO link steering, per-band controls,
+> a Link Policy tab, diagnostics and much more.
+>
+> ### 👉 Use **[woziwrt/mt7996-wifi7-manager](https://github.com/woziwrt/mt7996-wifi7-manager)** instead.
+>
+> The historical content below is kept for reference only.
+
+---
+
 # luci-app-wifi7
 
 **Release Candidate v2.1.0** — LuCI module for WiFi 7 (MT7996) — adds **Network > WiFi 7** to your OpenWrt interface.
